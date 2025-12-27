@@ -1,0 +1,30 @@
+{% load static %}
+
+<link rel="stylesheet" type="text/css" href="{% static 'todolist_css.css' %}">
+
+<form action="/todo_list/">
+    <input type="text" name="ti">
+    <input type="text" name="des">
+    <input type="submit" name="bt">
+
+</form>
+
+
+
+<div class="container bootstrap snippets bootdey">
+    <div class="row">
+        <ul class="notes">
+            {% for i in x %}
+
+            <li>
+                <div class="rotate-1 lazur-bg">
+                    <small>{{i.time}} {{i.date}}</small>
+                    <h4>{{i.title}}</h4>
+                    <p>{{i.description}}</p>
+                    <a href="#" class="text-danger pull-right"><i class="fa fa-trash-o "></i></a>
+                </div>
+            </li>   
+             {% endfor %}
+        </ul>  
+    </div>
+</div>

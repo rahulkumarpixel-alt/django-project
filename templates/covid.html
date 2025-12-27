@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>User Data</title>
+	<link rel="stylesheet" type="text/css" href="{% static 'student_details_style.css' %}">
+</head>
+<body>
+     <div class="main-div">
+     	<div class="content">
+     		<div class="tables">
+     			<h1>COVID-19 DATA</h1>
+     			<table>
+     				<thead>
+     					<tr>
+     					<th>CONTINENT</th>
+		                    <th>COUNTRY</th>
+		                    <th>FLAG</th>
+		                    <th>CASES</th>
+		                    <th>TODAY CASES</th>
+		                    <th>DEATHS</th>
+		                    <th>RECOVERED</th>
+		                    <th>ACTIVE</th>
+		                    <th>TESTS</th>
+
+     					</tr>
+     					
+     				</thead>
+
+     				<tbody>
+     					{% for i in info %}
+
+
+
+
+     					<tr>
+     						<td>{{i.continent}}</td>
+     						<td>{{i.country}}</td>
+     						<td><img src="{{i.countryInfo.flag}}" width="70"height="70"></td>
+     						<td>{{i.cases}}</td>
+     						<td>{{i.todayCases}}</td>
+     						<td>{{i.deaths}}</td>
+     						<td>{{i.recovered}}</td>
+     						<td>{{i.active}}</td>
+     						<td>{{i.tests}}</td>
+     						
+
+
+     						
+
+     					</tr>
+     					{% endfor %}
+     				</tbody>
+
+     			</table>	  
+     		</div>
+     	</div>
+
+     </div>
+
+
+</body>
+</html>

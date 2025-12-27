@@ -1,0 +1,193 @@
+{% load static %}
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="{% static 'style_ecommerce.css' %}">
+    <title>Bella Cosmetics - Premium Beauty Products</title>
+
+</head>
+<body>
+    <header id="header">
+        {% include 'ecom_header.html'%}
+    </header>
+
+    <main class="container">
+        <div class="page-nav">
+            <button class="page-btn active" >🛍️ Shop Products</button>
+            <button class="page-btn" >📱 Product Details</button>
+            <button class="page-btn" >🛒 Shopping Cart</button>
+            <button class="page-btn">💳 Checkout</button>
+        </div>
+
+        <section id="products" class="page-section active">
+            <div class="hero-section">
+                <h1 class="hero-title">✨ Discover Timeless Beauty</h1>
+                <p class="hero-subtitle">Indulge in premium cosmetics crafted to elevate your natural elegance</p>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active">All Products</button>
+                <button class="filter-btn">💄 Lips</button>
+                <button class="filter-btn" >👁️ Eyes</button>
+                <button class="filter-btn">✨ Face</button>
+                <button class="filter-btn" >🆕 New Arrivals</button>
+            </div>
+
+            <div class="product-grid">
+                <!-- Lipstick Products -->
+                <div class="product-card" data-category="lipstick">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">💄</div>
+                    <h3 class="product-title">Velvet Matte Lipstick</h3>
+                    <p class="product-brand">Bella</p>
+                    <p class="product-price">$24.99 <span class="price-original">$29.99</span></p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.8 (120)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="lipstick">
+                    <div class="product-image">💄</div>
+                    <h3 class="product-title">Glossy Shine Lipstick</h3>
+                    <p class="product-brand">Bella</p>
+                    <p class="product-price">$19.99</p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.5 (85)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <!-- Eyes Products -->
+                <div class="product-card" data-category="eyes">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">👁️</div>
+                    <h3 class="product-title">Luminous Eyeliner</h3>
+                    <p class="product-brand">Luxe</p>
+                    <p class="product-price">$14.99 <span class="price-original">$18.99</span></p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.3 (90)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="eyes">
+                    <div class="product-image">👁️</div>
+                    <h3 class="product-title">Volumizing Mascara</h3>
+                    <p class="product-brand">Luxe</p>
+                    <p class="product-price">$22.99</p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.7 (110)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <!-- Face Products -->
+                <div class="product-card" data-category="face">
+                    <div class="product-image">✨</div>
+                    <h3 class="product-title">Radiant Foundation</h3>
+                    <p class="product-brand">Glow</p>
+                    <p class="product-price">$34.99</p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.6 (150)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="face">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-image">✨</div>
+                    <h3 class="product-title">Blush Palette</h3>
+                    <p class="product-brand">Glow</p>
+                    <p class="product-price">$19.99 <span class="price-original">$24.99</span></p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.4 (95)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <!-- New Arrivals -->
+                <div class="product-card" data-category="new">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">🆕</div>
+                    <h3 class="product-title">Hydrating Lip Balm</h3>
+                    <p class="product-brand">Bella</p>
+                    <p class="product-price">$12.99</p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.2 (70)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="new">
+                    <div class="product-image">🆕</div>
+                    <h3 class="product-title">Glow Highlighter</h3>
+                    <p class="product-brand">Luxe</p>
+                    <p class="product-price">$27.99</p>
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="rating-text">4.9 (130)</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="wishlist-btn">❤️</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   
+</body>
+</html>

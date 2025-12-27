@@ -1,0 +1,31 @@
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+ <link rel="stylesheet" type="text/css" href="{% static 'style_signup.css' %}">
+</head>
+<body>
+  <center>
+  <div class="form-box">
+    <h2 style="color:#59FAED">{{msg}}</h2>
+    <h2>Create Account</h2>
+    <div>
+      <form method="POST">
+        {% csrf_token %}
+      <input type="text" placeholder="Full Name" required class="focus:ring-2 focus:ring-red-500" name="fn"/>
+      <input type="email" placeholder="Email" required class="focus:ring-2 focus:ring-red-500" name="em"/>
+      <input type="password" placeholder="Password" required class="focus:ring-2 focus:ring-red-500" name="ps"/>
+      <input type="submit" class="hero-btn" value="SIGNUP "/>
+      <p>Already have an account? <a href="/ecomuser/ecomsignin/">Sign in</a></p>
+    </form>
+    </div>
+  </div>
+  </center>
+</body>
+</html>
